@@ -1,0 +1,12 @@
+# Binários e objetos
+*.exe
+*.o
+*.out
+loot_system
+
+# Arquivo de save gerado pelo programa
+inventario.txt
+
+# Editor
+.vscode/
+.idea/
