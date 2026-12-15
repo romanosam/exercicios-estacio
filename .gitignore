@@ -1,0 +1,7 @@
+# Executáveis e binários gerados na compilação
+*.exe
+*.o
+*.out
+
+# Dados salvos pelo programa em tempo de execução
+inventario.txt
